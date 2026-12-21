@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Audit Git tree filenames before checkout, including bare repositories"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = { file = "LICENSE" }
 license-files = ["LICENSE"]
 authors = [{name = "KanadeK"}]
 dependencies = []

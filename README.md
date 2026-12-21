@@ -1,7 +1,7 @@
 # RefPort
 
 [![CI](https://github.com/KanadeK/refport/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/refport/actions/workflows/ci.yml)
-[简体中文](README.zh-CN.md) · [MIT](LICENSE)
+[简体中文](README.zh-CN.md) · [MITNC-1.0](LICENSE)
 
 Find Git tree names that can break a Windows or macOS checkout **before creating the worktree**. RefPort reads Git objects, so it works on a bare clone even when the same commit cannot be checked out on your machine.
 
